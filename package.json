@@ -2,6 +2,7 @@
   "name": "batch1",
   "version": "0.1.0",
   "private": true,
+  "homepage":"https://sugirtha2.github.io/batch1/",
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
     "@tailwindcss/postcss": "^4.1.18",
