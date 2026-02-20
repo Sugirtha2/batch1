@@ -17,6 +17,10 @@ export const Home = () => {
        {/* <Component1 />
        <Component2 />
        <Component3 /> */}
+       <div>
+        <p>thi is the home page</p>
+        <button>login</button>
+       </div>
        </>
     )
 } 
