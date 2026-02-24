@@ -3,7 +3,7 @@ import './App.css';
 import { useEffect, useState } from 'react';
 import { Component1, Component2, Component3, ProductCard, ProductPreviewNew, UserCard } from './component';
 import { Link, Route, Routes } from 'react-router-dom';
-import { Home } from './components/Home';
+import Home from "./components/Home";
 import { AboutUs } from './components/Aboutus';
 import { Dashboard } from './components/products/Dashboard';
 import { ProductList } from './components/products/ProductList';
@@ -100,6 +100,7 @@ function App() {
         <Route path='/component1' element={<Component1 />} />
         <Route path='/component2' element={<Component2 />} />
         <Route path='/component3' element={<Component3 />} />
+        <Route path="/aboutus" element={<AboutUs />} />
       </Routes>
       
       {/* <Link to="about-us">About US</Link> */}
